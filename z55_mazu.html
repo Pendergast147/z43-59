@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 55 Mazurek</title>
+</head>
+
+<body>
+
+<p style="color:green; font-size:20px;">
+ZADANIE 55 - PROSTOKĄT Z GWIAZDEK
+</p>
+
+<input type="button" value="Rysuj prostokąt" onclick="fun_maz()" />
+
+<script>
+
+function fun_maz()
+{
+    var a_maz = parseInt(prompt("Podaj wysokość (a)", ""));
+    var b_maz = parseInt(prompt("Podaj szerokość (b)", ""));
+
+    var wiersz_maz;
+
+    // 1. górna krawędź
+    for(var i_maz=1;i_maz<=b_maz;i_maz++)
+    {
+        document.write("*");
+    }
+
+    document.write("<br>");
+
+    // 2. środek (wiersze)
+    for(var i_maz=1;i_maz<=a_maz-2;i_maz++)
+    {
+        wiersz_maz = "*";
+
+        for(var j_maz=1;j_maz<=b_maz-2;j_maz++)
+        {
+            wiersz_maz += "&nbsp;&nbsp;";
+        }
+
+        wiersz_maz += "*";
+
+        document.write(wiersz_maz);
+        document.write("<br>");
+    }
+
+    // 3. dolna krawędź
+    for(var i_maz=1;i_maz<=b_maz;i_maz++)
+    {
+        document.write("*");
+    }
+}
+
+</script>
+
+</body>
+</html>

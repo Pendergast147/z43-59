@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Oktawian Mazurek Z40</title>
+</head>
+
+<body>
+
+<div style="color:red;font-size:50px;">
+
+<script>
+var x = prompt("podaj argument x=", "");
+var x_maz = parseFloat(x);
+
+document.write("czytany argument x = " + x_maz + "<br>");
+
+function f_maz(x_maz) {
+
+    if (x_maz >= 1) {
+        return 1;
+    }
+
+    if (x_maz >= -2 && x_maz < 1) {
+        return x_maz * x_maz;
+    }
+
+    if (x_maz < -2) {
+        return 4;
+    }
+}
+
+var wynik = f_maz(x_maz);
+
+document.write("f(x) = " + wynik.toFixed(2) + "<br>");
+</script>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+<textarea cols="90" rows="24">
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Oktawian MAzurek zadanie42</title>
+</head>
+
+<body style="background:silver">
+
+<div style="color:green;font-size:40px;">
+<script>
+
+var imie_maz = "Oktawian";
+var nazw_maz = "Mazurek";
+var nr_maz = 12;
+
+var liczba1_maz = imie_maz.length;
+var liczba2_maz = imie_maz.length + 7;
+var liczba3_maz = nazw_maz.length;
+var liczba4_maz = nazw_maz.length + 4;
+
+document.write("Oktawian Mazurek nr " + nr_maz + "<br><br>");
+
+document.write("liczba1 = " + liczba1_maz + "<br>");
+document.write("liczba2 = " + liczba2_maz + "<br>");
+document.write("liczba3 = " + liczba3_maz + "<br>");
+document.write("liczba4 = " + liczba4_maz + "<br><br>");
+
+var opcja1_maz = liczba1_maz;
+var opcja2_maz = liczba3_maz + 20;
+var opcja3_maz = liczba4_maz + 50;
+
+var opcja_maz = parseFloat(prompt("Wybierz opcję: " + opcja1_maz + ", " + opcja2_maz + ", " + opcja3_maz, ""));
+
+if (opcja_maz == opcja1_maz) {
+document.write("<font color=blue size=7>OPCJA 1 - teoria operatorów logicznych</font><br>");
+document.write("<font color=green size=5>&& - i, || - lub, ! - zaprzeczenie</font><br>");
+document.write("<font color=green size=5>Operatory służą do łączenia warunków</font><br>");
+}
+
+if (opcja_maz == opcja2_maz) {
+var x_maz = parseFloat(prompt("Podaj liczbę:", ""));
+if (x_maz > liczba3_maz && x_maz <= liczba4_maz) {
+document.write("<font color=green size=6>Liczba należy do przedziału (" + liczba3_maz + ";" + liczba4_maz + "]</font><br>");
+} else {
+document.write("<font color=red size=6>Liczba nie należy do przedziału</font><br>");
+}
+}
+
+if (opcja_maz == opcja3_maz) {
+var y_maz = parseFloat(prompt("Podaj liczbę:", ""));
+if (y_maz < liczba1_maz || y_maz >= liczba2_maz) {
+document.write("<font color=green size=6>Liczba należy do (-∞," + liczba1_maz + ") lub [" + liczba2_maz + ",∞)</font><br>");
+} else {
+document.write("<font color=red size=6>Liczba nie należy do przedziału</font><br>");
+}
+}
+
+if (opcja_maz != opcja1_maz && opcja_maz != opcja2_maz && opcja_maz != opcja3_maz) {
+document.write("<font color=red size=7>Nie ma takiej opcji</font><br>");
+}
+
+</script>
+</div>
+
+</body>
+</html>
+</textarea>

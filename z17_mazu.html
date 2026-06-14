@@ -1,0 +1,73 @@
+<!DOCTOTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8"/>
+<title>Mazurek zadanie 17 </title>
+</head>
+<body>
+
+
+
+<b>Pytania: </b><br>
+<b>1.</b> Wymień cztery sposoby wyprowadzania danych w JS, <br> 
+Cztery sposoby<b><u> wyprowadzania</b> </u> danych na stronę: <br>
+ z użyciem dokument.write()  <br>
+ z użyciem okienka alert()  <br>
+ do okienek formularza  <br>
+ do tabeli  <br> <br>
+<b>2.</b> Czym jest funkcja w JS, omów przy użyciu 4 podpunktów?  <br> 
+<b>Co to jest funkcja?</b> <br>
+ Jest to zbiór zgrupowanych instrukcji, które możemy uruchamiać  poprzez podanie ich nazwy, <br>
+ Każda funkcja po wywołaniu wykonuje swój wewnętrzny kod, <br>
+ Funkcja może mieć argumenty, które wchodzą do wnętrza funkcji i są tam przetwarzane np. suma_kry(a, b), <br>
+ Może(nie zawsze) zwrócić  obliczoną wartość  zapisaną po słowie kluczowym <b>return.</b> <br> <br>
+<b>3.</b> Omów metody <b> getElementsByName, getElementById, getElementByTagName </b> (może być w postaci tabeli), <br> 
+<b> <u> Wybrane metody obiektu document </b> </u>
+<table border="1" style="width: 700px; height: 300px;">
+<td><b> Metoda</b></td> 
+<td><b>Opis </b></td>
+<tr align="left">
+ <td><font size="3" color="black" face="Verdana">getElementById("id ")  </font></td> 
+<td><font size="3" color="black" face="Verdana">dostęp do wszystkich elementów o konkretnej 
+wartości atrybutu id  </font></td> 
+</tr>
+<tr>
+<br>
+<tr align="left">
+ <td><font size="3" color="black" face="Verdana">getElementByTagName("znacznik")  </font></td> 
+<td><font size="3" color="black" face="Verdana">dostęp do wszystkich elementów o typie 
+znacznika, np. P lub DIV   </font></td> 
+<tbody>
+ <tr align="left">
+ <td><font size="3" color="black" face="Verdana">getElementByName("nazwa")  </font></td> 
+<td><font size="3" color="black" face="Verdana">dostęp do wszystkich elementów o konkretnej 
+wartości atrybutu  </font></td> 
+</tr>
+</table> 
+<br>
+<b>4.</b> Omów właściwości  <b> innerHTML  innerText  className. </b> (każdą osobno)<br>
+<b><u>Właściwości tak pobranego elementu to:</b> </u> <br>
+-<b> innerHTML –</b> jest to właściwość, która umożliwia odczyt, zmodyfikowanie, wstawienie, albo <br>
+usunięcie kodu HTML z danego elementu HTML np. w tabeli, <br>
+- <b>innerText – </b>umożliwia określenie ciągu znaków który zostanie umieszczony w elemencie, <br>
+- <b>className –</b> umożliwia określenie klasy CSS użytej do prezentacji elementu. 
+<b>Przykład:</b> <br>
+<textarea cols="80" rows="16">
+<!DOCTYPE html>   
+<head>    
+<title> Przykłady dostępu do elementów </title>    
+<meta charset="utf-8">   
+<style type="text/css">      
+.wyroznienieCzerwone { color: Red; font-weight: 600; }     
+</style> 
+</head>  
+<body>   
+<div id="nazwa"></div>   
+<script> 
+document.getElementById("nazwa").innerHTML = "Witaj";         
+document.getElementById("nazwa").className = "wyroznienieCzerwone";   
+</script>  
+</body> 
+</textarea>
+</body>
+</html>

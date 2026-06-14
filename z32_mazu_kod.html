@@ -1,0 +1,45 @@
+<html> 
+   <body> 
+     <textarea cols="150" rows="300"> 
+      <!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Z 32 Mazurek 3K</title>
+<script type="text/javascript">
+function Monitor(marka, przekatna, rozdzielczosc, cena) {
+    this.marka = marka;
+    this.przekatna = przekatna;
+    this.rozdzielczosc = rozdzielczosc;
+    this.cena = cena;
+}
+Monitor.prototype.Monitor_wyswietl_Mazurek = function() {
+    document.write("Obiekt: Monitor<br>");
+    document.write("Pola: marka, przekatna, rozdzielczosc, cena<br>");
+    document.write("Metoda: Monitor_wyswietl_Mazurek<br>");
+};
+var monitor1 = new Monitor("Samsung", "24\"", "1920x1080", 1200);
+var monitor2 = new Monitor("LG", "27\"", "2560x1440", 1500);
+var monitor3 = new Monitor("Acer", "22\"", "1920x1080", 1000);
+document.write("Dostęp do właściwości obiektów:<br>");
+document.write("Monitor1: " + monitor1.marka + ", " + monitor1.przekatna + ", " + monitor1.rozdzielczosc + ", " + monitor1.cena + "<br>");
+document.write("Monitor2: " + monitor2.marka + ", " + monitor2.przekatna + ", " + monitor2.rozdzielczosc + ", " + monitor2.cena + "<br>");
+document.write("Monitor3: " + monitor3.marka + ", " + monitor3.przekatna + ", " + monitor3.rozdzielczosc + ", " + monitor3.cena + "<br>");
+monitor1.Monitor_wyswietl_Mazurek();
+monitor2.Monitor_wyswietl_Mazurek();
+monitor3.Monitor_wyswietl_Mazurek();
+monitor1.gwarancja = "24 miesiące";
+monitor1.Monitor_pokaz_Mazurek = function() {
+    document.write("Nowe pole: gwarancja<br>");
+    document.write("Nowa metoda: Monitor_pokaz_Mazurek<br>");
+};
+monitor1.Monitor_pokaz_Mazurek();
+</script>
+</head>
+<body>
+</body>
+</html>
+
+      </textarea> 
+    </body> 
+</html> 

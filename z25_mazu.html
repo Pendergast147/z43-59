@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Zadanie 25 Mazurek</title>
+</head>
+<body>
+
+<div style="color:blue; font-size:28px;">
+
+<script>
+
+
+var No_maz = parseFloat(prompt("Podaj ilość początkową No [szt]:",""));
+var t_maz = parseFloat(prompt("Podaj czas t [lata]:",""));
+var Tpol_maz = parseFloat(prompt("Podaj T1/2 [lata]:",""));
+
+
+var lambda_maz = Math.log(2) / Tpol_maz;
+
+
+var N_maz = No_maz * Math.pow(Math.E, (-lambda_maz * t_maz));
+
+
+document.write("No = "+No_maz+" szt<br>");
+document.write("t = "+t_maz+" lat<br>");
+document.write("T1/2 = "+Tpol_maz+" lat<br><br>");
+
+document.write("λ = "+lambda_maz.toFixed(7)+" 1/rok<br><br>");
+
+document.write("N(t) = "+N_maz.toFixed(2)+" szt<br><br>");
+
+</script>
+
+</div>
+
+</body>
+</html>

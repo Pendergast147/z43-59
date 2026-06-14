@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mazurek Oktawian z38</title>
+
+<style>
+#demo_now {
+    color: red;
+    font-size: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<div>Oktawian MAzurek nr12</div><br>
+
+<div>Rozdzielczość ekranu/monitora – liczba pikseli na całym ekranie urządzenia (screen.width / screen.height)</div><br>
+
+<div>Szerokość/wysokość przeglądarki – aktualny rozmiar okna strony WWW (window.innerWidth / window.innerHeight)</div><br>
+
+<p id="demo_now"></p>
+
+<script>
+var w = window.innerWidth;
+var h = window.innerHeight;
+
+document.getElementById("demo_now").innerHTML =
+"szerokość przeglądarki: " + w + ", wysokość: " + h + ".";
+</script>
+
+<br><br>
+
+<script>
+document.write("<font color='silver' size='6'>Twoja rozdzielczość ekranu to: </font>");
+document.write("<font color='silver' size='6'>" + screen.width + "</font>");
+document.write("<font color='silver' size='6'> x </font>");
+document.write("<font color='silver' size='6'>" + screen.height + "</font>");
+</script>
+
+<br><br>
+
+<script>
+if (screen.width < 800 || screen.height < 600) {
+    document.write("Rozdzielczość ekranu powinna być większa niż 800x600");
+}
+</script>
+
+</body>
+</html>

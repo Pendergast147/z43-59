@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 26 Kod mazurek</title>
+<style>
+    body { font-family: Verdana, sans-serif; background-color: #f2f2f2; padding: 20px; }
+    pre { background-color: #fff; border: 1px solid #000; padding: 15px; overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<h2>Kod źródłowy zadanie 26 – trapez równoramienny</h2>
+
+<pre>
+// Autor: Mazurek
+
+function Pow_mazurek(a, b, h) {
+    return ((a + b) / 2) * h;
+}
+
+function Obw_mazurek(a, b, h) {
+    var diff = Math.abs(a - b);
+    var ramie = Math.sqrt(Math.pow(diff/2, 2) + Math.pow(h, 2));
+    return a + b + 2 * ramie;
+}
+
+var a = parseFloat(prompt("Podaj górną podstawę a:", ""));
+var b = parseFloat(prompt("Podaj dolną podstawę b:", ""));
+var h = parseFloat(prompt("Podaj wysokość h:", ""));
+
+var pole = Pow_mazurek(a, b, h);
+var obw = Obw_mazurek(a, b, h);
+
+document.write("<h3>Trapez równoramienny:</h3>");
+document.write("Pole = " + pole.toFixed(2) + "<br>");
+document.write("Obwód = " + obw.toFixed(2) + "<br>");
+</pre>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Kod źródłowy - Zadanie 16</title>
+<style>
+  pre {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    overflow-x: auto;
+  }
+</style>
+</head>
+<body>
+<h1 style="text-align:center;">Kod źródłowy – Zadanie 16</h1>
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;title&gt;Zadanie 16 - Oktaw Mazurek&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div style="color:blue;font-size:50px;"&gt;
+&lt;script language="JavaScript"&gt;
+var D1_mac = prompt("A=", "");
+var D2_mac = prompt("B=", "");
+var a = parseFloat(D1_mac);
+var b = parseFloat(D2_mac);
+var c;
+var d;
+var e;
+var f;
+var o;
+
+c = a * a * a;
+d = 3 * a * a * b;
+e = 3 * a * b * b;
+f = b * b * b;
+o = c + d + e + f;
+
+document.write("(" + a + " + " + b + ")^3 = " 
++ a + "^3 + 3((" + a + ")^2)(" + b + ") + 3(" + a + ")((" + b + ")^2) + " 
++ b + "^3 = " + c + " + " + d + " + " + e + " + " + f + " = " + o);
+&lt;/script&gt;
+&lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+</body>
+</html>

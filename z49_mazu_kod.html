@@ -1,0 +1,51 @@
+<textarea cols="90" rows="24">
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 47 Mazurek</title>
+</head>
+
+<body>
+
+<p style="color:green; font-size:20px;">
+ZADANIE 47 - TRÓJKĄT (do...while)
+</p>
+
+<input type="button" value="Uruchom" onclick="fun_maz()" />
+
+<script>
+
+function fun_maz()
+{
+    var a_maz, b_maz, c_maz;
+    var warunek_maz;
+
+    do {
+        a_maz = parseFloat(prompt("Podaj bok a", ""));
+        b_maz = parseFloat(prompt("Podaj bok b", ""));
+        c_maz = parseFloat(prompt("Podaj bok c", ""));
+
+        warunek_maz =
+            (a_maz > 0) &&
+            (b_maz > 0) &&
+            (c_maz > 0) &&
+            (a_maz + b_maz > c_maz) &&
+            (a_maz + c_maz > b_maz) &&
+            (b_maz + c_maz > a_maz);
+
+        if(!warunek_maz)
+        {
+            document.write("BŁĄD: podane boki NIE tworzą trójkąta. Wpisz ponownie.<br><br>");
+        }
+
+    } while(!warunek_maz);
+
+    document.write("OK: podane boki tworzą trójkąt!");
+}
+
+</script>
+
+</body>
+</html>
+</textarea>

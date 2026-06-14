@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 56 Mazurek</title>
+</head>
+
+<body>
+
+<p style="color:green; font-size:20px;">
+ZADANIE 56 - PROSTOKĄT Z GWIAZDEK Mazurek Oktawian nr12
+</p>
+
+<input type="button" value="Rysuj prostokąt" onclick="fun_maz()" />
+
+<script>
+
+function fun_maz()
+{
+    var imie_maz = prompt("Podaj imię", "");
+    var nazwisko_maz = prompt("Podaj nazwisko", "");
+
+    var dl_imie_maz = imie_maz.length;
+    var dl_nazwisko_maz = nazwisko_maz.length;
+
+    var a_maz = (dl_nazwisko_maz % 4) + 5;
+    var b_maz = (dl_imie_maz % 6) + 20;
+
+    // górna krawędź
+    for(var i_maz=1;i_maz<=b_maz;i_maz++)
+    {
+        document.write("*");
+    }
+
+    document.write("<br>");
+
+    // środek (pionowe boki)
+    for(var i_maz=1;i_maz<=a_maz-2;i_maz++)
+    {
+        document.write("*");
+
+        for(var j_maz=1;j_maz<=b_maz-2;j_maz++)
+        {
+            document.write("&nbsp;&nbsp;");
+        }
+
+        document.write("*<br>");
+    }
+
+    // dolna krawędź
+    for(var i_maz=1;i_maz<=b_maz;i_maz++)
+    {
+        document.write("*");
+    }
+}
+
+</script>
+
+</body>
+</html>

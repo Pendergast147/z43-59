@@ -1,0 +1,45 @@
+<textarea cols="90" rows="24">
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 46 Mazurek</title>
+</head>
+
+<body>
+
+<p style="color:green; font-size:47px;">
+ZADANIE 44 - PĘTLA FOR Oktawian MAazurek 3K
+</p>
+
+<input type="button" value="Oblicz" onclick="fun_maz()" />
+
+<script>
+
+function fun_maz()
+{
+    var i_maz;
+    var ile_maz = 13;
+    var rozmiar_maz = 41;
+
+    document.write("ilość wykonania pętli = " + ile_maz + "<br>");
+    document.write("wielkość liter = " + rozmiar_maz + "px<br><br>");
+
+    for(i_maz=1;i_maz<=ile_maz;i_maz++)
+    {
+        if(i_maz % 2 == 1)
+        {
+            document.write("<span style='font-size:" + rozmiar_maz + "px;'>Mazurek</span><br>");
+        }
+        else
+        {
+            document.write("<span style='font-size:" + rozmiar_maz + "px;'>Oktawian</span><br>");
+        }
+    }
+}
+
+</script>
+
+</body>
+</html>
+</textarea>

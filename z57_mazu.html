@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 57 Mazurek</title>
+</head>
+
+<body>
+
+<p style="color:green; font-size:20px;">
+ZADANIE 57 - Zamina wielkości tekstu Mazurek
+</p>
+
+<input type="button" value="Uruchom" onclick="fun_maz()" />
+
+<script>
+
+function fun_maz()
+{
+    var l1_maz;
+    var l2_maz;
+    var pocz_maz;
+    var tekst_maz;
+
+      do {
+        l1_maz = parseInt(prompt("Podaj liczbę l1 (20-60)", ""));
+        if(l1_maz < 20 || l1_maz > 60)
+        {
+            document.write("liczba l1 nie należy do przedziału <20,60><br>");
+        }
+    } while(l1_maz < 20 || l1_maz > 60);
+
+    do {
+        l2_maz = parseInt(prompt("Podaj liczbę l2 (20-60)", ""));
+        if(l2_maz < 20 || l2_maz > 60)
+        {
+            document.write("liczba l2 nie należy do przedziału <20,60><br>");
+        }
+    } while(l2_maz < 20 || l2_maz > 60);
+
+    pocz_maz = parseInt(prompt("Podaj początkową wielkość tekstu (px)", ""));
+    tekst_maz = prompt("Podaj tekst", "");
+
+       if(l1_maz < l2_maz)
+    {
+        for(var i_maz = pocz_maz; i_maz <= 100; i_maz += 5)
+        {
+            document.write("<p style=\"font-size:"+i_maz+"px; color:black;\">"+tekst_maz+"</p>");
+        }
+    }
+    else if(l2_maz < l1_maz)
+    {
+        for(var i_maz = pocz_maz; i_maz >= 0; i_maz -= 5)
+        {
+            document.write("<p style=\"font-size:"+i_maz+"px; color:black;\">"+tekst_maz+"</p>");
+        }
+    }
+    else
+    {
+        document.write("<p style=\"font-size:"+pocz_maz+"px; color:black;\">"+tekst_maz+"</p>");
+    }
+}
+
+</script>
+
+</body>
+</html>

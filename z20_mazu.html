@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Mazurek Zadanie20</title>
+<meta charset="UTF-8">
+</head>
+<body>
+
+<h2>Obliczanie długości boków trójkąta</h2>
+
+Podaj punkt A:<br>
+xa: <input type="text" id="xa_maz"> 
+ya: <input type="text" id="ya_maz"><br><br>
+
+Podaj punkt B:<br>
+xb: <input type="text" id="xb_maz"> 
+yb: <input type="text" id="yb_maz"><br><br>
+
+Podaj punkt C:<br>
+xc: <input type="text" id="xc_maz"> 
+yc: <input type="text" id="yc_maz"><br><br>
+
+<input type="button" value="Oblicz długości boków" onclick="policzymy()">
+
+<div id="wynik" style="color:red;font-size:25px;margin-top:20px;"></div>
+
+<script type="text/javascript">
+
+function AB_kry()
+{
+    var xa = parseFloat(document.getElementById("xa_maz").value);
+    var ya = parseFloat(document.getElementById("ya_maz").value);
+    var xb = parseFloat(document.getElementById("xb_maz").value);
+    var yb = parseFloat(document.getElementById("yb_maz").value);
+
+    var ab = Math.sqrt( Math.pow((xb-xa),2) + Math.pow((yb-ya),2) );
+    return ab;
+}
+
+function BC_kry()
+{
+    var xb = parseFloat(document.getElementById("xb_maz").value);
+    var yb = parseFloat(document.getElementById("yb_maz").value);
+    var xc = parseFloat(document.getElementById("xc_maz").value);
+    var yc = parseFloat(document.getElementById("yc_maz").value);
+
+    var bc = Math.sqrt( Math.pow((xc-xb),2) + Math.pow((yc-yb),2) );
+    return bc;
+}
+
+function AC_kry()
+{
+    var xa = parseFloat(document.getElementById("xa_maz").value);
+    var ya = parseFloat(document.getElementById("ya_maz").value);
+    var xc = parseFloat(document.getElementById("xc_maz").value);
+    var yc = parseFloat(document.getElementById("yc_maz").value);
+
+    var ac = Math.sqrt( Math.pow((xc-xa),2) + Math.pow((yc-ya),2) );
+    return ac;
+}
+
+function policzymy()
+{
+    var a = AB_kry();
+    var b = BC_kry();
+    var c = AC_kry();
+
+    document.getElementById("wynik").innerHTML =
+        "AB = " + a.toFixed(2) + "<br>" +
+        "BC = " + b.toFixed(2) + "<br>" +
+        "AC = " + c.toFixed(2);
+}
+
+</script>
+
+</body>
+</html>

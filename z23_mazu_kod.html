@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie drabina KOD Mazurek</title>
+<style>
+    body { font-family: Verdana, sans-serif; background-color: #f2f2f2; padding: 20px; }
+    pre { background-color: #fff; border: 1px solid #000; padding: 15px; overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<h2>Kod źródłowy – obliczanie drabiny i kąta</h2>
+
+<pre>
+
+function Drabina(d, x) {
+    c = parseFloat(d);
+    d = parseFloat(x);
+
+    Drabina_w = Math.sqrt((c*c) + (d*d));
+    document.getElementsByName('drab')[0].value = Drabina_w.toFixed(2);
+
+    alert("Drabina = " + Drabina_w.toFixed(2) + " cm");
+
+    document.getElementById("pokaz1").innerHTML =
+        "Drabina = " + Drabina_w.toFixed(2) + " cm<br>";
+}
+
+function Alfa(d, x) {
+    c = parseFloat(d);
+    d = parseFloat(x);
+
+    var sinA = c / Math.sqrt((c*c) + (d*d));
+    var aRad = Math.asin(sinA);
+    var aDeg = aRad * 180 / Math.PI;
+
+    Alfa_w = aDeg;
+    document.getElementsByName('alfa')[0].value = Alfa_w.toFixed(2);
+
+    alert("Alfa = " + Alfa_w.toFixed(2));
+
+    document.getElementById("pokaz2").innerHTML =
+        "Alfa = " + Alfa_w.toFixed(2) + "<br>";
+}
+</pre>
+
+</body>
+</html>

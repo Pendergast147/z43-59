@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 27 KOD Mazurek</title>
+<style>
+    body { font-family: Verdana, sans-serif; background-color: #f2f2f2; padding: 20px; }
+    pre { background-color: #fff; border: 1px solid #000; padding: 15px; overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<h2>Kod źródłowy zadanie 27 – lot samolotu</h2>
+
+<pre>
+// Autor: Mazurek
+
+function H_mazurek(s, odl) {
+    return Math.sqrt(Math.pow(s, 2) - Math.pow(odl, 2));
+}
+
+function Kat_mazurek(s, h) {
+    return Math.asin(h / s) * (180 / Math.PI);
+}
+
+var odl_maz parseFloat(prompt("Podaj odległość Artur–Dawid (odl_maz):", ""));
+var s_maz parseFloat(prompt("Podaj drogę samolotu s_maz:", ""));
+
+if (s_maz odl_maz) {
+    alert("s_kow musi być większe od odl_maz!");
+} else {
+    var h_kow = H_mazurek (s_maz, odl_maz);
+    var kat_kow = Kat_mazurek(s_maz, h_);
+
+    document.write("<h3>Lot samolotu:</h3>");
+    document.write("Wysokość h_mazmazurek = " + h_maz.toFixed(2) + "<br>");
+    document.write("Kąt startu kat_maz = " + kat_maz.toFixed(2) + "°<br>");
+}
+</pre>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<textarea cols="90" rows="24">
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Oktawian Mazurek 41</title>
+
+<style>
+h1 { text-transform: uppercase; }
+</style>
+</head>
+
+<body>
+
+<h1>Proste działania Oktawian MAzurek 3k Z41</h1>
+
+<label for="a">Podaj pierwszą liczbę:</label>
+<input type="number" id="a">
+<br><br>
+
+<label for="b">Podaj drugą liczbę:</label>
+<input type="number" id="b">
+<br><br>
+
+<input type="button" value="DODAWANIE" onclick="suma_maz()">
+<input type="button" value="ODEJMOWANIE" onclick="roznica_maz()">
+<input type="button" value="MNOŻENIE" onclick="iloczyn_maz()">
+<input type="button" value="DZIELENIE" onclick="iloraz_maz()">
+<input type="button" value="TEORIA-Mazurek" onclick="teoria_maz()">
+
+<div id="wynik" style="margin-top:20px;"></div>
+
+<script>
+
+function suma_maz() {
+ var a = document.getElementById("a").value;
+ var b = document.getElementById("b").value;
+
+ if (a == "" || b == "") {
+  document.getElementById("wynik").innerHTML = "Proszę uzupełnić obie liczby.";
+ } else {
+  a = parseFloat(a);
+  b = parseFloat(b);
+  var suma = a + b;
+  document.getElementById("wynik").innerHTML =
+  "Wynik działania wynosi: " + suma.toFixed(2);
+ }
+}
+
+function roznica_maz() {
+ var a = document.getElementById("a").value;
+ var b = document.getElementById("b").value;
+
+ if (a == "" || b == "") {
+  document.getElementById("wynik").innerHTML = "Proszę uzupełnić obie liczby.";
+ } else {
+  a = parseFloat(a);
+  b = parseFloat(b);
+  var roznica = a - b;
+  document.getElementById("wynik").innerHTML =
+  "Wynik działania wynosi: " + roznica.toFixed(2);
+ }
+}
+
+function iloczyn_maz() {
+ var a = document.getElementById("a").value;
+ var b = document.getElementById("b").value;
+
+ if (a == "" || b == "") {
+  document.getElementById("wynik").innerHTML = "Proszę uzupełnić obie liczby.";
+ } else {
+  a = parseFloat(a);
+  b = parseFloat(b);
+  var iloczyn = a * b;
+  document.getElementById("wynik").innerHTML =
+  "Wynik działania wynosi: " + iloczyn.toFixed(2);
+ }
+}
+
+function iloraz_maz() {
+ var a = document.getElementById("a").value;
+ var b = document.getElementById("b").value;
+
+ if (a == "" || b == "") {
+  document.getElementById("wynik").innerHTML = "Proszę uzupełnić obie liczby.";
+ } else {
+  a = parseFloat(a);
+  b = parseFloat(b);
+
+  if (b == 0) {
+   document.getElementById("wynik").innerHTML = "Nie wolno dzielić przez zero.";
+  } else {
+   var iloraz = a / b;
+   document.getElementById("wynik").innerHTML =
+   "Wynik działania wynosi: " + iloraz.toFixed(2);
+  }
+ }
+}
+
+function teoria_maz() {
+
+ document.getElementById("wynik").innerHTML =
+ "1. label + input - pola formularza<br>" +
+ "2. onclick - uruchamia funkcję<br>" +
+ "3. getElementById - pobiera dane<br>" +
+ "4. if - sprawdzanie warunków<br>" +
+ "5. innerHTML - wyświetlanie wyniku";
+}
+
+</script>
+
+</body>
+</html>
+</textarea>

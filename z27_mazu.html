@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Mazurek Zadanie27</title>
+
+<script>
+
+    function H_mazurek(s, odl) {
+        return Math.sqrt(Math.pow(s, 2) - Math.pow(odl, 2));
+    }
+
+    function Kat_mazurek(s, h) {
+        // kąt w stopniach
+        return Math.asin(h / s) * (180 / Math.PI);
+    }
+
+    function oblicz27() {
+        let odl = parseFloat(document.getElementById("odl_maz").value);
+        let s = parseFloat(document.getElementById("s_maz").value);
+
+        if (isNaN(odl) || isNaN(s) || s <= odl) {
+            alert("Podaj poprawne wartości: s_kow musi być większe od odl_maz.");
+            return;
+        }
+
+        let h = H_mazurek(s, odl);
+        let kat = Kat_mazurek(s, h);
+
+        // wypisywanie do formularza
+        document.getElementById("h_maz").value = h.toFixed(2);
+        document.getElementById("kat_maz").value = kat.toFixed(2);
+
+        // wypisywanie document.write
+        document.write("<h2>Wyniki zadanie 27</h2>");
+        document.write("Wysokość h_maz: " + h.toFixed(2) + " m<br>");
+        document.write("Kąt startu samolotu: " + kat.toFixed(2) + "°<br>");
+    }
+
+</script>
+</head>
+
+<body>
+
+<h2>Zadanie 27 – obliczenia lotu samolotu</h2>
+
+<form>
+    Odległość Artur–Dawid (odl_maz):  
+    <input type="number" id="odl_maz" step="0.01"><br><br>
+
+    Droga samolotu do momentu bycia nad Dawidem (s_maz):  
+    <input type="number" id="s_maz" step="0.01"><br><br>
+
+    <input type="button" value="Oblicz zadanie27" onclick="oblicz27()"><br><br>
+
+    Wysokość h_maz:  
+    <input type="text" id="h_maz" readonly><br><br>
+
+    Kąt startu (kat_maz):  
+    <input type="text" id="kat_maz" readonly><br><br>
+</form>
+
+</body>
+</html>

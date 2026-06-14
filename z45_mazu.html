@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 45 Mazurek 3K nr12</title>
+</head>
+
+<body>
+
+<p style="color:green; font-size:20px;">
+ZADANIE 45 - LICZBY PARZYSTE
+</p>
+
+<input type="button" value="Oblicz" onclick="fun_maz()" />
+
+<script>
+
+function fun_maz()
+{
+    var i_maz;
+    var koniec_petli_maz;
+
+    koniec_petli_maz = prompt("Podaj liczbę końcową", "");
+
+    for(i_maz=2; i_maz<=koniec_petli_maz; i_maz=i_maz+2)
+    {
+        document.write("liczba parzysta: " + i_maz + "<br>");
+    }
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 30 Mazurek</title>
+
+<script type="text/javascript">
+
+var Monitor = {
+    marka: "Samsung",
+    przekatna: "24 cale",
+    rozdzielczosc: "1920x1080",
+
+    Monitor_wyswietl_Macholla: function () {
+        document.write("<b>Nazwa obiektu:</b> Monitor<br><br>");
+        document.write("<b>Pola obiektu:</b><br>");
+        document.write("marka: " + this.marka + "<br>");
+        document.write("przekątna: " + this.przekatna + "<br>");
+        document.write("rozdzielczość: " + this.rozdzielczosc + "<br><br>");
+        document.write("<b>Nazwa metody:</b> Monitor_wyswietl_Mazurek");
+    }
+};
+
+function pokaz_opis() {
+    document.getElementById("opis").innerHTML =
+    "Programowanie obiektowe<br>" +
+    "Obiekt: Monitor<br>" +
+    "Pola: marka, przekątna, rozdzielczość<br>" +
+    "Metoda: Monitor_wyswietl_Mazurek";
+}
+
+function uruchom_kod() {
+    Monitor.Monitor_wyswietl_Mazurek();
+}
+
+</script>
+</head>
+
+<body>
+
+<p style="font-size: 20px" >
+ programowanie obiektowe (nr 10)
+</p>
+<button onclick="pokaz_opis()">Pokaż opis zadania</button>
+
+<p id="opis"></p>
+
+</body>
+</html

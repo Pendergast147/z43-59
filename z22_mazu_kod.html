@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Zadanie 22 Kod Mazurek</title>
+<style>
+    body { font-family: Verdana, sans-serif; background-color: #f2f2f2; padding: 20px; }
+    pre { background-color: #fff; border: 1px solid #000; padding: 15px; overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<h2>Kod źródłowy zadanie 22 – pole i obwód prostokąta</h2>
+
+<pre>
+// Autor: mazurek
+
+function Pole_mazurek(a_maz, b_maz) {
+    return a_maz* b_maz;
+}
+
+function Obw_mazurek(a_maz, b_maz) {
+    return 2 * (a_maz + b_maz);
+}
+
+var a_dana_maz = parseFloat(prompt("Podaj długość a prostokąta:", ""));
+var b_dana_maz = parseFloat(prompt("Podaj długość b prostokąta:", ""));
+
+var pole = Pole_mazurek(a_dana_maz, b_dana_maz);
+var obw = Obw_mazurek(a_dana_maz, b_dana_maz);
+
+document.write("<h3>Prostokąt:</h3>");
+document.write("Pole = " + pole.toFixed(2) + "<br>");
+document.write("Obwód = " + obw.toFixed(2) + "<br>");
+</pre>
+
+</body>
+</html>

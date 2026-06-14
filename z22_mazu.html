@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Zadanie 22 Mazurek</title>
+<meta charset="UTF-8">
+</head>
+<body>
+
+<h2>Obliczanie pola i obwodu prostokąta</h2>
+
+Podaj bok a: 
+<input type="text" id="a_dana_maz"><br><br>
+
+Podaj bok b:
+<input type="text" id="b_dana_maz"><br><br>
+
+<input type="button" value="Oblicz pole" onclick="pole_maz()">
+<input type="button" value="Oblicz obwód" onclick="obwod_maz()"><br><br>
+
+Pole: <input type="text" id="pole"><br><br>
+Obwód: <input type="text" id="obw"><br><br>
+
+<script type="text/javascript">
+
+function Pole_mazurek(a_maz,b_maz)
+{
+    var p = a_maz * b_maz;
+    return p;
+}
+
+function obwod_mazurek(a_maz,b_maz)
+{
+    var o = 2 * (a_maz + b_maz);
+    return o;
+}
+
+function pole_mac()
+{
+    var a = parseFloat(document.getElementById("a_dana_maz").value);
+    var b = parseFloat(document.getElementById("b_dana_maz").value);
+
+    var wynik = Pole_mazurek(a,b);
+    document.getElementById("pole").value = wynik.toFixed(2);
+}
+
+function obwod_maz()
+{
+    var a = parseFloat(document.getElementById("a_dana_maz").value);
+    var b = parseFloat(document.getElementById("b_dana_maz").value);
+
+    var wynik = obwod_mazurek(a,b);
+    document.getElementById("obw").value = wynik.toFixed(2);
+}
+
+</script>
+
+</body>
+</html>
